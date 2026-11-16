@@ -68,3 +68,6 @@ dist/
 /vocab/compiled/
 /vocab/sources/*/*
 !/vocab/sources/*/STUB.md
+
+# Scratch and test runs (house rule: visible, git-ignored work/ folder)
+/work/
